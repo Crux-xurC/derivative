@@ -1,0 +1,4 @@
+(test
+ (name test_derivative)
+ (deps (source_tree fixture))
+ (libraries derivative yojson llvm llvm.irreader))

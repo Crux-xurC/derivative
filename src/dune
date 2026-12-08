@@ -1,0 +1,3 @@
+(library
+ (name derivative)
+ (libraries unix yojson llvm llvm.irreader llvm.debuginfo))
