@@ -12,13 +12,14 @@ dune exec -- derivative <project root> <requests.jsonl> --out DIR [--work DIR]
 dune exec -- derivative <project root> --from-manuscript <manuscript.jsonl> --out DIR [--work DIR]
 ```
 
-A request is one region, as manuscript's `--llvm` output names it:
+A request is one region, as manuscript's `--llvm` output names it; `come seeding` writes them to `<field>/requests.jsonl`:
 
 ```json
 {"region":"src/t.c#168","source":"src/t.c","function":"acc","start":[11,31],"end":[16,4],"body_hash":"…"}
 ```
 
-`--from-manuscript` asks for every region no row of a manuscript `--llvm` output passed (the stand-in until seeding sends requests).
+`--from-manuscript` asks for every region no row of a manuscript `--llvm` output passed, with no `body_hash` (for trying derivative without
+Chicomecoatl; seeding counts only rows that ended well, and does not ask again for a region already lowered or stopped).
 
 For each C file with regions to lower:
 

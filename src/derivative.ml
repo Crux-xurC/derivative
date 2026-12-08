@@ -55,7 +55,7 @@ let read_jsonl path =
   In_channel.with_open_text path In_channel.input_lines |> List.filter (fun l -> String.trim l <> "") |> List.map J.from_string
 
 (* The regions no row of a manuscript --llvm output passed: a region with count 0 in every row that has
-   coverage (the stand-in for seeding's requests until it sends them). *)
+   coverage (for trying derivative without Chicomecoatl: its seeding writes the requests). *)
 let requests_of_manuscript (rows : J.t list) : request list =
   let seen = Hashtbl.create 64 and order = ref [] in
   List.iter
