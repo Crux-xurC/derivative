@@ -24,7 +24,14 @@ let () =
       let root = if Filename.is_relative root then Filename.concat (Sys.getcwd ()) root else root in
       let out = if Filename.is_relative !out then Filename.concat (Sys.getcwd ()) !out else !out in
       let keep = !work <> "" in
-      let work = if keep then (ignore (Sys.command ("mkdir -p " ^ Filename.quote !work)); !work) else Filename.temp_dir "derivative" "" in
+      (* absolute: clang and opt run in the project's root *)
+      let work =
+        if keep then (
+          let w = if Filename.is_relative !work then Filename.concat (Sys.getcwd ()) !work else !work in
+          ignore (Sys.command ("mkdir -p " ^ Filename.quote w));
+          w)
+        else Filename.temp_dir "derivative" ""
+      in
       let lines = Derivative.run ~root ~out ~work reqs in
       if not keep then ignore (Sys.command ("rm -rf " ^ Filename.quote work));
       List.iter (fun j -> print_endline (Yojson.Safe.to_string j)) lines

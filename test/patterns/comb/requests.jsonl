@@ -1,0 +1,14 @@
+{"region": "src/k01.c#83", "source": "src/k01.c", "function": "jump", "start": [5, 5], "end": [5, 20], "body_hash": "h"}
+{"region": "src/k01.c#151", "source": "src/k01.c", "function": "k01", "start": [8, 20], "end": [10, 4], "body_hash": "h"}
+{"region": "src/k02.c#99", "source": "src/k02.c", "function": "k02", "start": [6, 5], "end": [7, 4], "body_hash": "h"}
+{"region": "src/k03.c#92", "source": "src/k03.c", "function": "k03", "start": [4, 5], "end": [4, 20], "body_hash": "h"}
+{"region": "src/k03.c#139", "source": "src/k03.c", "function": "k03", "start": [8, 1], "end": [9, 12], "body_hash": "h"}
+{"region": "src/k04.c#18", "source": "src/k04.c", "function": "k04", "start": [1, 19], "end": [1, 48], "body_hash": "h"}
+{"region": "src/k04.c#19", "source": "src/k04.c", "function": "k04", "start": [1, 20], "end": [1, 30], "body_hash": "h"}
+{"region": "src/k04.c#32", "source": "src/k04.c", "function": "k04", "start": [1, 33], "end": [1, 41], "body_hash": "h"}
+{"region": "src/k04.c#43", "source": "src/k04.c", "function": "k04", "start": [1, 44], "end": [1, 47], "body_hash": "h"}
+{"region": "src/k04.c#112", "source": "src/k04.c", "function": "k04", "start": [5, 5], "end": [5, 15], "body_hash": "h"}
+{"region": "src/k05.c#52", "source": "src/k05.c", "function": "k05", "start": [3, 16], "end": [3, 34], "body_hash": "h"}
+{"region": "src/k05.c#76", "source": "src/k05.c", "function": "k05", "start": [4, 5], "end": [4, 13], "body_hash": "h"}
+{"region": "src/k06.c#47", "source": "src/k06.c", "function": "k06", "start": [3, 3], "end": [9, 10], "body_hash": "h"}
+{"region": "src/k06.c#74", "source": "src/k06.c", "function": "k06", "start": [5, 3], "end": [7, 10], "body_hash": "h"}
